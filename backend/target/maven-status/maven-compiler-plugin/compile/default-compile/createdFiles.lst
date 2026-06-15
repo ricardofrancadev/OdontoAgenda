@@ -1,0 +1,11 @@
+com\odontoagenda\repository\PacienteRepository.class
+com\odontoagenda\controller\PacienteController.class
+com\odontoagenda\service\ConsultaService.class
+com\odontoagenda\config\DataLoader.class
+com\odontoagenda\OdontoAgendaApplication.class
+com\odontoagenda\repository\ConsultaRepository.class
+com\odontoagenda\controller\ConsultaController.class
+com\odontoagenda\service\PacienteService.class
+com\odontoagenda\model\Paciente.class
+com\odontoagenda\config\OpenApiConfig.class
+com\odontoagenda\model\Consulta.class

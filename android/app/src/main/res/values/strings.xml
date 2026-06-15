@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OdontoAgenda</string>
+    <string name="entrar">Entrar</string>
+    <string name="cadastrar">Cadastrar</string>
+    <string name="email">E-mail</string>
+    <string name="senha">Senha</string>
+    <string name="nome_completo">Nome completo</string>
+    <string name="cpf">CPF</string>
+    <string name="telefone">Telefone</string>
+    <string name="agendar_consulta">Agendar Consulta</string>
+    <string name="minhas_consultas">Minhas Consultas</string>
+    <string name="perfil">Perfil</string>
+    <string name="inicio">Início</string>
+</resources>

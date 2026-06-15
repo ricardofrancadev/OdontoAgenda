@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00BCD4</color>
+    <color name="background">#F5F7FA</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#003c8f</color>
+    <color name="primary_light">#5e92f3</color>
+    <color name="status_agendada">#1565C0</color>
+    <color name="status_cancelada">#C62828</color>
+    <color name="status_confirmada">#2E7D32</color>
+    <color name="status_realizada">#616161</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="agendar_consulta">Agendar Consulta</string>
+    <string name="app_name">OdontoAgenda</string>
+    <string name="cadastrar">Cadastrar</string>
+    <string name="cpf">CPF</string>
+    <string name="email">E-mail</string>
+    <string name="entrar">Entrar</string>
+    <string name="inicio">Início</string>
+    <string name="minhas_consultas">Minhas Consultas</string>
+    <string name="nome_completo">Nome completo</string>
+    <string name="perfil">Perfil</string>
+    <string name="senha">Senha</string>
+    <string name="telefone">Telefone</string>
+    <style name="Theme.OdontoAgenda" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+    <style name="Theme.OdontoAgenda.NoActionBar" parent="Theme.OdontoAgenda">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.OdontoAgenda.Splash" parent="Theme.OdontoAgenda">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

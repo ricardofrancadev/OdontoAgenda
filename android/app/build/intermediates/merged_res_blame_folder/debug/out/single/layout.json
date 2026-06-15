@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/activity_perfil.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_perfil.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/fragment_consultas.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/fragment_consultas.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/activity_splash.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/item_consulta.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/item_consulta.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/activity_agendar_consulta.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_agendar_consulta.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/activity_cadastro.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_cadastro.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/activity_detalhes_consulta.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_detalhes_consulta.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/fragment_inicio.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/fragment_inicio.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/fragment_perfil.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/fragment_perfil.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/activity_login.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-mergeDebugResources-39:/layout/activity_home.xml",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_home.xml"
+    }
+]

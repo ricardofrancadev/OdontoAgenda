@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_activity_perfil.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_perfil.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_item_consulta.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/item_consulta.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_activity_login.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_activity_detalhes_consulta.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_detalhes_consulta.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_fragment_inicio.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/fragment_inicio.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_activity_splash.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_fragment_consultas.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/fragment_consultas.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_activity_agendar_consulta.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_agendar_consulta.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_activity_home.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_fragment_perfil.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/fragment_perfil.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/layout_activity_cadastro.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/layout/activity_cadastro.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/drawable_spinner_background.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/drawable/spinner_background.xml"
+    },
+    {
+        "merged": "com.odontoagenda.app-merged_res-40:/drawable_ic_tooth.xml.flat",
+        "source": "com.odontoagenda.app-main-42:/drawable/ic_tooth.xml"
+    }
+]
